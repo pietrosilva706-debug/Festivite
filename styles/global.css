@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --font-family: "Open Sans", sans-serif;
+    
+    --text: 400 1rem var(--font-family);
+    --text-sm: 400 0.875rem var(--font-family);
+    
+    --danger: #FF5959;
+
+    --input-base: #1C1F21;
+    --input-stroke: #363B40;
+    --input-placeholder: #869198;
+
+    --shape-background: #131516;
+    --shape-body: #212427;
+    --shape-button: #2D3136;
+    --shape-hover: #383D42;
+}
+
+
+body {
+    font: var(--text);
+    color: #C8CDD0;
+    background-color: var(--shape-background);
+}
+
+h1,h2 {
+    color: #F9F9F9;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-1 {
+    flex: 1;
+}

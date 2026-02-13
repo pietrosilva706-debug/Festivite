@@ -1,0 +1,40 @@
+#app {
+    display: grid;
+    grid-template-columns: minmax(25rem, auto) 1fr;
+    gap: 1.25rem;
+
+    max-width: 1240px;
+    height: 100vh;
+
+    padding: 1.25rem;
+    margin: auto;    
+}
+
+main {
+    overflow: auto;
+    background-color: var(--shape-body);
+
+    border-radius: 0.75rem;
+
+    padding: 5rem;
+
+    & h1 {
+        font: 700 1.75rem "Baloo 2", sans-serif;
+        margin-bottom: 2.5rem;
+    }
+}
+
+aside {
+    background-image: url(../assets/images/Background.png);
+    background-size: cover;
+    background-position: center;
+
+    border-radius: 0.75rem;
+
+    padding: 2rem;
+
+    & .aside-container {
+        display: grid;
+        gap: .75rem;
+    }
+}

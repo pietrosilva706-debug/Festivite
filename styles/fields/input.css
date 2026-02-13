@@ -1,0 +1,23 @@
+input {
+    appearance: none;
+    background-color: var(--input-base);
+
+    font: var(--text);
+    color: #F9F9F9;
+
+    border-radius: 0.6rem;
+    border: 1px solid var(--input-stroke);
+
+    width: 100%;
+    padding: 0.9rem 1rem;
+}
+
+label {
+    display: block;
+    font: var(--text-sm);
+    margin-bottom: 0.7rem;
+}
+
+fieldset .flex {
+    gap: 1.25rem;
+}
