@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,11 +44,11 @@
                         <div class="flex">
                             <div class="flex-1">
                                 <label for="init">Início</label>
-                                <input type="text" id="init" name="init" placeholder="DD/MM/AAAA, --:--">
+                                <input type="datetime-local" id="init" name="init">
                             </div>
                             <div class="flex-1">
                                 <label for="end">Fim</label>
-                                <input type="text" id="end" name="end" placeholder="DD/MM/AAAA, --:--">
+                                <input type="datetime-local" id="end" name="end">
                             </div>
                         </div>
 
@@ -83,8 +83,8 @@
                             </div>
 
                             <div class="flex-1">
-                                <label for="adress">Local</label>
-                                <input type="text" id="adress" name="adress" placeholder="Link ou endereço">
+                                <label for="local">Local</label>
+                                <input type="text" id="local" name="local" placeholder="Link ou endereço">
                             </div>
                         </div>
 
@@ -93,10 +93,6 @@
                             <textarea name="description" id="description" cols="30" rows="5" 
                                 placeholder="Escreva sobre os detalhes do evento"></textarea>
                         </div>
-                    </fieldset>
-
-                    <fieldset>
-                        
                     </fieldset>
                 </form>
             </div>
