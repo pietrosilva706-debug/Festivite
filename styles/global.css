@@ -6,10 +6,10 @@
 
 :root {
     --font-family: "Open Sans", sans-serif;
-    
+
     --text: 400 1rem var(--font-family);
     --text-sm: 400 0.875rem var(--font-family);
-    
+
     --danger: #FF5959;
 
     --input-base: #1C1F21;
@@ -27,9 +27,11 @@ body {
     font: var(--text);
     color: #C8CDD0;
     background-color: var(--shape-background);
+    scrollbar-color:  var(--input-stroke) transparent;
 }
 
-h1,h2 {
+h1,
+h2 {
     color: #F9F9F9;
 }
 
@@ -45,3 +47,4 @@ img {
 .flex-1 {
     flex: 1;
 }
+

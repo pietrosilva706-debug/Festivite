@@ -1,4 +1,5 @@
-input {
+input,
+textarea {
     appearance: none;
     background-color: var(--input-base);
 
@@ -18,6 +19,15 @@ label {
     margin-bottom: 0.7rem;
 }
 
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #59B2FF;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(89, 178, 255, 0.2);
+}
+
 fieldset .flex {
     gap: 1.25rem;
 }
+

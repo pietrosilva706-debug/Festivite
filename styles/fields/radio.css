@@ -1,0 +1,43 @@
+.radio-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0.3rem;
+    gap: 0.25rem;
+
+    background-color: var(--input-base);
+    border-radius: 0.5rem;
+    border: 1px solid var(--input-stroke);
+}
+
+.radio-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0.7rem;
+    gap: 0.5rem;
+
+    position: relative;
+
+    & input,
+    & input:focus,
+    & input:hover {
+        all: unset;
+        position: absolute;
+        inset: 0;
+    }
+
+    & label {
+        all: unset;
+        font: var(--text-sm);
+    }
+
+    &:has(:checked) {
+        background-color: var(--shape-button);
+        border-radius: 0.4rem;
+
+        & svg path {
+            stroke: #59b2ffc6;
+        }
+    }
+}
