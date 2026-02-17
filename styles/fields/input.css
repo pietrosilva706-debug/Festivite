@@ -40,11 +40,33 @@ input[type="datetime-local"] {
     }
 }
 
-input[type="checkbox"] {
+input[type="file"],
+input[type="file"]:hover,
+input[type="file"]:focus {
     all: unset;
-    
 }
 
 fieldset .flex {
     gap: 1.25rem;
+}
+
+input {
+    &:invalid {
+        border: 0.125rem solid var(--danger);
+    }
+
+    &[required]+.error {
+        display: flex;
+        align-items: center;
+        gap: .25rem;
+
+        font: var(--text-sm);
+        color: var(--danger);
+
+        margin-top: .25rem;
+    }
+
+    &:not(:focus):valid+.error {
+        display: none;
+    }
 }

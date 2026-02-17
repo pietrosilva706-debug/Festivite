@@ -1,0 +1,63 @@
+.switch {
+    position: relative;
+
+    background-color: var(--input-base);
+
+    border: 1px solid var(--input-stroke);
+    border-radius: 1rem;
+
+    width: 4rem;
+    height: 2rem;
+
+    & input,
+    & input:hover,
+    & input:focus {
+        all: unset;
+        position: absolute;
+        inset: 0;
+    }
+
+    &::before {
+        content: "";
+
+        position: absolute;
+        top: 50%;
+        left: 0.25rem;
+        transform: translateY(-50%);
+
+
+        width: 1.5rem;
+        height: 1.5rem;
+
+        background-color: var(--input-stroke);
+
+        border-radius: 50%;
+    }
+}
+
+.checkbox-wrapper {
+    position: relative;
+    display: flex;
+    gap: .75rem;
+
+    & [type="checkbox"] {
+        all: unset;
+        position: absolute;
+        inset: 0;
+    }
+
+    .checkbox-image {
+        flex: 0 0 1.25rem;
+        height: 1.25rem;
+        background-image: url(../../assets/icons/square_none.svg);
+    }
+
+    &:has(:checked) .checkbox-image {
+        background-image: url(../../assets/icons/checked.svg);
+    }
+
+    & span {
+        color: #59B2FF;
+        font-weight: 600;
+    }
+}

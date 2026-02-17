@@ -109,8 +109,4 @@
     & img {
         width: 100%;
     }
-
-    & label {
-        margin-top: 0.5rem;
-    }
 }

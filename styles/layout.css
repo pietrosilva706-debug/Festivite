@@ -38,3 +38,9 @@ aside {
         gap: .75rem;
     }
 }
+
+.divisor {
+    border: 1px solid var(--input-stroke);
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
