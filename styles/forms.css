@@ -7,6 +7,10 @@ fieldset {
     gap: 1rem;
 }
 
+fieldset + fieldset {
+    margin-top: 2rem;
+}
+
 legend {
     display: flex;
     align-items: center;

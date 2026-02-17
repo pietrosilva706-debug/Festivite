@@ -40,6 +40,11 @@ input[type="datetime-local"] {
     }
 }
 
+input[type="checkbox"] {
+    all: unset;
+    
+}
+
 fieldset .flex {
     gap: 1.25rem;
 }
